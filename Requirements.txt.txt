@@ -1,0 +1,8 @@
+Requirements.txt
+
+Flask==3.0.0
+gunicorn==23.0.0
+nltk==3.8.1
+scikit-learn==1.5.0
+numpy==1.26.4
+Werkzeug==3.0.0
